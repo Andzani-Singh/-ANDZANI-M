@@ -27,7 +27,7 @@
 
 ## 🌱 About Me
 
-- 🎓 Pursuing a Diploma in Information Technology (Software Development) at Vaal University of Technology.
+- 🎓 I hold a Diploma in  Information Technology (Software Development) from Vaal University of Technology.
 - 👨‍🏫 Undergraduate Personal Tutor at VUT, supporting students in programming, databases, and systems analysis.
 - 💻 Interested in frontend and backend development, building full-stack websites and desktop applications.
 - 📊 Interested in data analysis, data preparation, identifying trends, and turning data into meaningful insights.
